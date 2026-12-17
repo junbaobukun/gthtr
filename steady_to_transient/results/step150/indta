@@ -1,0 +1,6 @@
+=GTHTR native 100 s restart, local clock reset
+100 restart transnt
+103 35918 cmpress reset
+105 5.0 6.0
+201 3000.0 2.0e-7 1.0e-3 3 10 10 1000
+.
